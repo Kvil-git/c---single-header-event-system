@@ -1,0 +1,3 @@
+/home/kvil/Документы/coding projects/cpp/single header event system/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate.dir
+/home/kvil/Документы/coding projects/cpp/single header event system/build/_deps/googletest-subbuild/CMakeFiles/edit_cache.dir
+/home/kvil/Документы/coding projects/cpp/single header event system/build/_deps/googletest-subbuild/CMakeFiles/rebuild_cache.dir

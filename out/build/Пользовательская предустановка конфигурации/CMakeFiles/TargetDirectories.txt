@@ -1,0 +1,4 @@
+/home/kvil/Документы/coding projects/cpp/single header event system/out/build/Пользовательская предустановка конфигурации/CMakeFiles/EventControllerTests.dir
+/home/kvil/Документы/coding projects/cpp/single header event system/out/build/Пользовательская предустановка конфигурации/CMakeFiles/test.dir
+/home/kvil/Документы/coding projects/cpp/single header event system/out/build/Пользовательская предустановка конфигурации/CMakeFiles/edit_cache.dir
+/home/kvil/Документы/coding projects/cpp/single header event system/out/build/Пользовательская предустановка конфигурации/CMakeFiles/rebuild_cache.dir
